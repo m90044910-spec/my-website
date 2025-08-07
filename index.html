@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>আমিন সোলার সিস্টেম</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali&display=swap');
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Noto Sans Bengali', sans-serif;
+      background-color: #f4fff0;
+      color: #222;
+    }
+    header {
+      background-color: #008f4c;
+      padding: 20px;
+      color: white;
+      text-align: center;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    /* Slider */
+    .slider {
+      width: 100%;
+      height: 250px;
+      overflow: hidden;
+      position: relative;
+    }
+    .slides {
+      display: flex;
+      width: 300%;
+      animation: slide 12s infinite;
+    }
+    .slides img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+    @keyframes slide {
+      0% { margin-left: 0%; }
+      33% { margin-left: -100%; }
+      66% { margin-left: -200%; }
+      100% { margin-left: 0%; }
+    }
+
+    /* Section Styles */
+    section {
+      padding: 25px 20px;
+      text-align: center;
+    }
+    section h2 {
+      margin-bottom: 15px;
+      color: #007744;
+    }
+    .about p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    /* Categories */
+    .category-boxes {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+    }
+    .cat {
+      width: 45%;
+      margin-bottom: 20px;
+    }
+    .cat img {
+      width: 100%;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    .cat-title {
+      margin-top: 8px;
+      font-weight: bold;
+    }
+
+    /* Button */
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background-color: #00aa55;
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      margin: 25px auto;
+      font-weight: bold;
+    }
+
+    /* Video */
+    .video-box {
+      margin-bottom: 20px;
+    }
+    iframe, video {
+      width: 100%;
+      height: 220px;
+      border-radius: 10px;
+    }
+
+    footer {
+      background-color: #ddd;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🔆 আমিন সোলার সিস্টেম</h1>
+    <p>আধুনিক প্রযুক্তি, বিশ্বস্ত প্রতিষ্ঠান</p>
+    <nav>
+      <a href="#">হোম</a>
+      <a href="products.html">পণ্য</a>
+      <a href="#">যোগাযোগ</a>
+      <a href="#">অর্ডার</a>
+    </nav>
+  </header>
+
+  <!-- 🔁 Slider -->
+  <div class="slider">
+    <div class="slides">
+      <img src="https://i.ibb.co/fFNNGnX/solar1.jpg" alt="Slide 1">
+      <img src="https://i.ibb.co/VBfQHKP/solar2.jpg" alt="Slide 2">
+      <img src="https://i.ibb.co/xjzYN2Z/solar3.jpg" alt="Slide 3">
+    </div>
+  </div>
+
+  <!-- ℹ️ About Section -->
+  <section class="about">
+    <h2>আমাদের সম্পর্কে</h2>
+    <p>
+      আমরা "আমিন সোলার সিস্টেম" – বাংলাদেশে পরিবেশবান্ধব, আধুনিক ও সাশ্রয়ী মূল্যের সোলার প্রযুক্তি সেবায় নিরলসভাবে কাজ করে যাচ্ছি।<br>
+      বিশ্বাস, আন্তরিকতা ও মানের উপর ভিত্তি করে আমরা পৌঁছে দিচ্ছি আলোর সম্ভাবনা প্রতিটি ঘরে।
+    </p>
+  </section>
+
+  <!-- 🛠️ Categories -->
+  <section>
+    <h2>পণ্যের ধরন</h2>
+    <div class="category-boxes">
+      <div class="cat">
+        <img src="https://i.ibb.co/d62RmxD/panel.jpg" alt="Solar Panel">
+        <div class="cat-title">সোলার প্যানেল</div>
+      </div>
+      <div class="cat">
+        <img src="https://i.ibb.co/SJKtk1z/battery.jpg" alt="Battery">
+        <div class="cat-title">ব্যাটারি</div>
+      </div>
+      <div class="cat">
+        <img src="https://i.ibb.co/TvYgzvT/inverter.jpg" alt="Inverter">
+        <div class="cat-title">ইনভার্টার</div>
+      </div>
+      <div class="cat">
+        <img src="https://i.ibb.co/F3hVzDr/installation.jpg" alt="Installation">
+        <div class="cat-title">ইনস্টলেশন</div>
+      </div>
+    </div>
+
+    <a href="products.html" class="btn">সব পণ্য দেখুন</a>
+  </section>
+
+  <!-- 🎥 ভিডিও সেকশন -->
+  <section>
+    <h2>আমাদের কাজের ভিডিও</h2>
+
+    <!-- YouTube -->
+    <div class="video-box">
+      <iframe src="https://www.youtube.com/embed/your-video-id" allowfullscreen></iframe>
+    </div>
+
+    <!-- Local Video -->
+    <div class="video-box">
+      <video controls>
+        <source src="myvideo.mp4" type="video/mp4">
+        আপনার ব্রাউজার ভিডিও সাপোর্ট করে না।
+      </video>
+    </div>
+  </section>
+
+  <footer>
+    &copy; ২০২৫ - আমিন সোলার সিস্টেম | 📞 ০১৯৯৩৫৪১৯১৮
+  </footer>
+
+</body>
+</html>
